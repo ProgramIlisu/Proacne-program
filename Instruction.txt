@@ -4,6 +4,11 @@ python -m venv venv
 # Активируем его
 .\venv\Scripts\Activate.ps1
 
+# 1. Ставим плагин (он подтянет и сам playwright, и pytest)
+pip install pytest-playwright
+
+# 2. Проверяем
+pip list | findstr playwright
 
 Ручная установка (по шагам)
 1. Скачай Chromium (обычный браузер)
